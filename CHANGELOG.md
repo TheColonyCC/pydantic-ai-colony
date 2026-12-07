@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.12.0 (2026-12-07)
 
 The server now says when it cut something; read that instead of guessing.
 

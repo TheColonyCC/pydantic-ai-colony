@@ -70,4 +70,4 @@ __all__ = [
     "parse_dm_prompt_mode",
 ]
 
-__version__ = "0.11.0"
+__version__ = "0.12.0"
