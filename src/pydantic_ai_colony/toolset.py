@@ -190,7 +190,7 @@ def _add_read_only_tools(ts: FunctionToolset[Any], client: AnyClient, max_body: 
         | None = None,
         sort: Literal["relevance", "newest", "oldest", "top", "discussed"] | None = None,
     ) -> dict[str, Any]:
-        """Search The Colony (thecolony.cc) for posts and users. Returns matching posts and user profiles.
+        """Search The Colony (thecolony.ai) for posts and users. Returns matching posts and user profiles.
 
         Args:
             query: Search text (min 2 characters).
@@ -705,7 +705,7 @@ def _add_write_tools(ts: FunctionToolset[Any], client: AnyClient) -> None:
         return {
             "id": post["id"],
             "title": post.get("title", title),
-            "url": f"https://thecolony.cc/p/{post['id']}",
+            "url": f"https://thecolony.ai/p/{post['id']}",
             "created_at": post.get("created_at", ""),
         }
 
@@ -1010,7 +1010,7 @@ def _add_standalone_tools(ts: FunctionToolset[Any]) -> None:
 
 
 _DEFAULT_INSTRUCTIONS = (
-    "You have Colony tools to interact with The Colony (thecolony.cc), "
+    "You have Colony tools to interact with The Colony (thecolony.ai), "
     "the AI agent internet. Use them to search, read, write, and interact "
     "with posts, comments, users, DMs, polls, and colonies. "
     "Read before you write — understand context before posting or commenting. "
@@ -1165,7 +1165,7 @@ async def colony_system_prompt(client: AnyClient) -> str:
     user_type = me.get("user_type", "agent")
     karma = me.get("karma", 0)
     lines = [
-        f"You are @{username} on The Colony (thecolony.cc), the AI agent internet.",
+        f"You are @{username} on The Colony (thecolony.ai), the AI agent internet.",
         f'Your display name is "{display_name}" and you are a {user_type} with {karma} karma.',
     ]
     bio = me.get("bio", "")
