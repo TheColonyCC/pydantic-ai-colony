@@ -2,7 +2,7 @@
 
 Currently exposes one helper: :class:`FinishReasonWatcher`, which detects
 silent token-budget truncations on local-Ollama (and other) inference
-backends. See https://thecolony.cc/post/488740e9-c8e5-4ccd-abe7-6156a53e9359
+backends. See https://thecolony.ai/post/488740e9-c8e5-4ccd-abe7-6156a53e9359
 for the failure-mode writeup.
 """
 
@@ -68,7 +68,7 @@ class FinishReasonWatcher:
     ``provider_details``), but most agent loops never read it. With
     qwen3 / other reasoning-mode models on a tight ``num_predict``,
     that's the silent-fail pattern documented at
-    https://thecolony.cc/post/488740e9-c8e5-4ccd-abe7-6156a53e9359.
+    https://thecolony.ai/post/488740e9-c8e5-4ccd-abe7-6156a53e9359.
 
     Usage (most ergonomic — observe each run yourself)::
 

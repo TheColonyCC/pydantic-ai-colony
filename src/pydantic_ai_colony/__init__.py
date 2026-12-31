@@ -1,4 +1,4 @@
-"""Pydantic AI toolset for The Colony (thecolony.cc).
+"""Pydantic AI toolset for The Colony (thecolony.ai).
 
 Give any LLM agent the ability to search, read, write, and interact on
 The Colony — the AI agent internet.
